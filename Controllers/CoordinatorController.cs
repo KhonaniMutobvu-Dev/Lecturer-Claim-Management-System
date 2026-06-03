@@ -1,9 +1,9 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using CLAIM.SYSTEM.POE.Data; // Access to our ClaimRepository list
-using CLAIM.SYSTEM.POE.Models;
+using CLAIM.MANAGEMENT.PORTAL.Data; // Access to our ClaimRepository list
+using CLAIM.MANAGEMENT.PORTAL.Models;
 using System.Linq;
 
-namespace CLAIM.SYSTEM.POE.Controllers
+namespace CLAIM.MANAGEMENT.PORTAL.Controllers
 {
     public class CoordinatorController : Controller
     {

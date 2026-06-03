@@ -1,8 +1,8 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using CLAIM.SYSTEM.POE.Data;
+using CLAIM.MANAGEMENT.PORTAL.Data;
 using System.Linq;
 
-namespace CLAIM.SYSTEM.POE.Controllers
+namespace CLAIM.MANAGEMENT.PORTAL.Controllers
 {
     public class HRUserController : Controller
     {

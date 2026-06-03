@@ -1,7 +1,7 @@
 ﻿using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace CLAIM.SYSTEM.POE.Models
+namespace CLAIM.MANAGEMENT.PORTAL.Models
 {
     public class Claim
     {

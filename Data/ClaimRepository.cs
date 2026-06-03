@@ -1,8 +1,8 @@
-﻿using CLAIM.SYSTEM.POE.Models;
+﻿using CLAIM.MANAGEMENT.PORTAL.Models;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace CLAIM.SYSTEM.POE.Data
+namespace CLAIM.MANAGEMENT.PORTAL.Data
 {
     // This acts as your database
     public static class ClaimRepository

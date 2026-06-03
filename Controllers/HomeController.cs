@@ -1,8 +1,8 @@
 using System.Diagnostics;
-using CLAIM.SYSTEM.POE.Models;
+using CLAIM.MANAGEMENT.PORTAL.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace CLAIM.SYSTEM.POE.Controllers
+namespace CLAIM.MANAGEMENT.PORTAL.Controllers
 {
     public class HomeController : Controller
     {

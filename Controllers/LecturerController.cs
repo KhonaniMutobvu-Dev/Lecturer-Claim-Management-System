@@ -1,12 +1,12 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using CLAIM.SYSTEM.POE.Models;
-using CLAIM.SYSTEM.POE.Data; // This allows us to access ClaimRepository
+using CLAIM.MANAGEMENT.PORTAL.Models;
+using CLAIM.MANAGEMENT.PORTAL.Data; // This allows us to access ClaimRepository
 using Microsoft.AspNetCore.Http;
 using System.IO;
 using System.Threading.Tasks;
 using System;
 
-namespace CLAIM.SYSTEM.POE.Controllers
+namespace CLAIM.MANAGEMENT.PORTAL.Controllers
 {
     public class LecturerController : Controller
     {
